@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "arenza": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.arenza.ai/mcp",
+        "--header",
+        "Authorization: Bearer ${ARENZA_TOKEN}"
+      ],
+      "env": {
+        "ARENZA_TOKEN": "arz_live_paste_your_token_here"
+      }
+    }
+  }
+}
